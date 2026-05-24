@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global dark + gold base theme */
+html,
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #0b0d10;
+	color: #e6e2d6;
+}
+
+* {
+	box-sizing: border-box;
+}
